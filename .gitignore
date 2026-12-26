@@ -1,0 +1,29 @@
+# 本機編譯與測試產物，執行檔僅放 GitHub Releases
+.build/
+bin/
+obj/
+*.exe
+*.pdb
+*.dll
+*.zip
+*.log
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# 私人設定與金鑰
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+*.snk
+.aws/
+.codex/
+.agents/
